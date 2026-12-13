@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amtsbrief letter review worksheet</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { max-width: 48rem; margin: 2rem auto; padding: 0 1.25rem; font: 16px/1.5 system-ui, sans-serif; color: #111; }
+    h1 { font-size: 1.6rem; }
+    label { display: block; margin-top: 1.25rem; font-weight: 600; }
+    input, textarea { display: block; width: 100%; margin-top: .4rem; padding: .6rem; border: 1px solid #555; border-radius: 0; font: inherit; color: inherit; background: white; }
+    textarea { min-height: 6rem; resize: vertical; }
+    .help { margin: .35rem 0; font-size: .9rem; }
+    footer { margin-top: 1.5rem; border-top: 1px solid #555; padding-top: .75rem; }
+    @page { size: A4; margin: 15mm; }
+    @media print {
+      body { max-width: none; margin: 0; padding: 0; font-size: 11pt; }
+      label, input, textarea, footer { break-inside: avoid; }
+      textarea { resize: none; }
+      .screen-only { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Letter review worksheet</h1>
+    <p>Check the original letter. Leave unconfirmed fields blank: a missing value does not mean that no action or deadline exists.</p>
+    <p class="screen-only">Open this file locally. Fill it in here or print the blank sheet with your browser's Print command. Entries are not saved by this page; keep any printed or saved copy private.</p>
+    <label for="sender">Confirmed sender</label>
+    <input id="sender" name="sender" type="text" autocomplete="off">
+    <p class="help">Copy the sender only after checking the original.</p>
+    <label for="action">Confirmed requested action</label>
+    <textarea id="action" name="action" autocomplete="off"></textarea>
+    <p class="help">Quote the request and note its page. Leave blank if unclear.</p>
+    <label for="date">Confirmed action or response deadline</label>
+    <input id="date" name="date" type="text" autocomplete="off">
+    <p class="help">Distinguish a deadline from the letter's issue date. Do not turn a relative deadline into an assumed calendar date.</p>
+    <label for="evidence">Exact date wording, page and unresolved questions</label>
+    <textarea id="evidence" name="evidence" autocomplete="off"></textarea>
+    <footer>Orientation only. This is not legal advice. Review uncertainties before using a date in a calendar or preparing a reply.</footer>
+  </main>
+</body>
+</html>
