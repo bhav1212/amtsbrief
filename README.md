@@ -28,6 +28,18 @@ uv run --locked streamlit run app.py
 
 Open <http://127.0.0.1:8501> and click **Run example**. This creates and reads a synthetic PDF in memory. Confirm that `04.03.2030` is the issue date and only `18.03.2030` is offered for export. Text PDFs need no OCR installation.
 
+## Printable review worksheet
+
+Open [the review worksheet](docs/review-worksheet.html) from your local checkout
+in a browser. It starts with blank sender, requested-action and deadline fields;
+no extracted or assumed value is filled in. Check the original letter, record
+only confirmed information, and use the evidence area for quoted wording and
+unresolved questions. Leave uncertain fields blank.
+
+Use your browser's **Print** command to print the blank sheet or your completed
+copy. The page works offline and does not save entries. Keep printed and saved
+copies private; reloading the file is not a way to save your review.
+
 ## Configuration and privacy
 
 **Local by default.** Files are read in memory on a loopback-only server; the app does not persist documents or send them to an API. Close the session when finished. Do not expose this personal workstation tool as a public upload service.
